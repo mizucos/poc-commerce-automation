@@ -1,0 +1,16 @@
+{
+  "name": "shopling-negative-stock-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shopling negative stock invalidation automation PoC.",
+  "scripts": {
+    "shopling:login": "node scripts/shopling/login.mjs",
+    "shopling:negative-stock": "node scripts/shopling/negative-stock.mjs",
+    "shopling:check-session": "node scripts/shopling/check-session.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.0.0"
+  },
+  "devDependencies": {}
+}
